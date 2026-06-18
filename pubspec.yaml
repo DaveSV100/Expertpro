@@ -1,0 +1,27 @@
+name: expertpro
+description: "ExpertPro — a premium services marketplace connecting customers with technicians, engineers, freelancers, and service companies."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  go_router: ^14.2.0
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  supabase: ^2.12.0 # used only by tool/seed.dart (CLI seeder)
+
+flutter:
+  uses-material-design: true
